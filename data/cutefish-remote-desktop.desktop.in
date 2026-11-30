@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Remote Desktop
+Comment=Connect to a Windows desktop or published RemoteApp
+Exec="@CMAKE_INSTALL_FULL_BINDIR@/cutefish-remote-desktop" %f
+Icon=preferences-desktop-display
+Terminal=false
+Categories=Network;RemoteAccess;
+MimeType=application/x-rdp;
+Keywords=RDP;Windows;RemoteApp;FreeRDP;
